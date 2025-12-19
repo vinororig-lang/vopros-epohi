@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вопрос Эпохи - Telegram канал</title>
+    <meta name="description" content="Автоматический сайт для Telegram канала Вопрос Эпохи">
+    <meta name="keywords" content="Telegram, канал, вопросы, философия, анализ">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <i class="fas fa-question-circle"></i>
+                <span>Вопрос Эпохи</span>
+            </a>
+            <div class="nav-links">
+                <a href="#posts"><i class="fas fa-newspaper"></i> Посты</a>
+                <a href="#about"><i class="fas fa-info-circle"></i> О канале</a>
+                <a href="https://t.me/vopros_epohi" target="_blank" class="nav-cta">
+                    <i class="fab fa-telegram"></i> Подписаться
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Вопрос Эпохи</h1>
+            <p class="hero-subtitle">Глубокий анализ. Философские размышления. Поиск смыслов.</p>
+            <div class="hero-stats" id="heroStats">
+                <div class="stat">
+                    <i class="fas fa-sync-alt fa-spin"></i>
+                    <span>Загрузка...</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#posts" class="btn btn-primary">
+                    <i class="fas fa-arrow-down"></i> Читать посты
+                </a>
+                <a href="https://t.me/vopros_epohi" target="_blank" class="btn btn-secondary">
+                    <i class="fab fa-telegram"></i> Telegram канал
+                </a>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" fill="currentColor"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" fill="currentColor"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" fill="currentColor"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="container">
+        <!-- Информация о канале -->
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <h2><i class="fas fa-info-circle"></i> О канале</h2>
+                <p>Что такое "Вопрос Эпохи" и зачем этот сайт</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Глубокий анализ</h3>
+                    <p>Разбираем сложные вопросы современности с разных точек зрения</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Актуально</h3>
+                    <p>Реагируем на важные события сразу, как они происходят</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Сообщество</h3>
+                    <p>Тысячи думающих людей обсуждают важные темы</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Посты -->
+        <section id="posts" class="posts-section">
+            <div class="section-header">
+                <h2><i class="fas fa-newspaper"></i> Последние посты</h2>
+                <p>Автоматически обновляется из Telegram канала</p>
+            </div>
+            
+            <div class="posts-controls">
+                <button id="refreshBtn" class="btn btn-primary">
+                    <i class="fas fa-sync-alt"></i> Обновить посты
+                </button>
+                <div class="last-update" id="lastUpdate">
+                    <i class="fas fa-clock"></i> Загрузка...
+                </div>
+            </div>
+            
+            <div class="posts-container" id="postsContainer">
+                <!-- Посты будут здесь -->
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Загружаем посты из Telegram...</p>
+                </div>
+            </div>
+            
+            <div class="posts-stats" id="postsStats">
+                <!-- Статистика появится здесь -->
+            </div>
+        </section>
+
+        <!-- Техническая информация -->
+        <section class="tech-section">
+            <div class="section-header">
+                <h2><i class="fas fa-cogs"></i> Как это работает</h2>
+                <p>Технологии, которые делают этот сайт возможным</p>
+            </div>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <i class="fab fa-telegram"></i>
+                    <h4>Telegram API</h4>
+                    <p>Автоматическое получение постов</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-js"></i>
+                    <h4>JavaScript</h4>
+                    <p>Динамическое отображение</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-github"></i>
+                    <h4>GitHub Pages</h4>
+                    <p>Бесплатный хостинг</p>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-server"></i>
+                    <h4>Render</h4>
+                    <p>Бесплатный сервер API</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-question-circle"></i> Вопрос Эпохи</h3>
+                <p>Сайт автоматически обновляется из Telegram канала</p>
+                <div class="footer-links">
+                    <a href="https://t.me/vopros_epohi" target="_blank">
+                        <i class="fab fa-telegram"></i> Канал
+                    </a>
+                    <a href="https://github.com/ваш-логин/vopros-epohi" target="_blank">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <button id="apiTestBtn">
+                        <i class="fas fa-plug"></i> Проверить API
+                    </button>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-cog"></i> Техническая информация</h3>
+                <div class="tech-info">
+                    <div class="info-item">
+                        <i class="fas fa-robot"></i>
+                        <span>Бот ID: 8339420167</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-hashtag"></i>
+                        <span>Канал: @vopros_epohi</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>Обновление: каждые 5 мин</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-code"></i> Исходный код</h3>
+                <p>Этот сайт с открытым исходным кодом. Вы можете:</p>
+                <ul>
+                    <li>Склонировать репозиторий</li>
+                    <li>Использовать для своего канала</li>
+                    <li>Предложить улучшения</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2024 Вопрос Эпохи. Посты загружаются автоматически из Telegram.</p>
+            <p class="debug-info" id="debugInfo">
+                <i class="fas fa-circle"></i> Загрузка статуса...
+            </p>
+        </div>
+    </footer>
+
+    <!-- Уведомления -->
+    <div id="notificationContainer"></div>
+
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+</body>
+</html>
